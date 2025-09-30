@@ -1,0 +1,9 @@
+<div class="container">
+  <h1 class="text-center my-4">Ask the Coach!</h1>
+  <%= form_with url: answer_path, method: :post, local: true, class: "mb-4" do %>
+    <div class="input-group">
+      <%= text_field_tag :question, nil, class: "form-control", placeholder: "Ask your question here", required: true %>
+      <%= submit_tag "Ask!", class: "btn btn-primary" %>
+    </div>
+  <% end %>
+</div>
